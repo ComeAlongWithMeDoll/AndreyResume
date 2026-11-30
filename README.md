@@ -47,6 +47,5 @@
 
 ### 📫 Контакты
 
-* **Telegram:** [@ваш_ник](https://t.me/ваш_ник)
-* **Email:** your.email@example.com
-* **LinkedIn / Портфолио:** [ссылка](https://example.com)
+* **Telegram:** [@ваш_ник](https://t.me/whenyouwakeup)
+* **Email:** ghrothisdeadgod@gmail.com
