@@ -1,4 +1,4 @@
-# Привет, я Андрей Ахметов 👋
+# Андрей Ахметов
 
 **Game Developer | Full-Stack Developer | AI & 3D Enthusiast**
 
@@ -47,5 +47,5 @@
 
 ### 📫 Контакты
 
-* **Telegram:** [@ваш_ник](https://t.me/whenyouwakeup)
+* **Telegram:** [@телеграм](https://t.me/whenyouwakeup)
 * **Email:** ghrothisdeadgod@gmail.com
